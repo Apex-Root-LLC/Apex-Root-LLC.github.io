@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="apex-og-title apex-og-desc">
+  <title id="apex-og-title">Apex Root LLC — Enterprise Cloud, Sub-Second Cloudflare Edge &amp; Autonomous AI Agents</title>
+  <desc id="apex-og-desc">US-registered Enterprise Cloud, Cloudflare Edge (100/100 Core Web Vitals), Evolution Horde v7.1.0 36-Agent AI Systems, and Technical SEO/GEO Engineering Studio.</desc>
+  <defs>
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002627" />
+      <stop offset="60%" stop-color="#032f30" />
+      <stop offset="100%" stop-color="#011c1d" />
+    </linearGradient>
+    <radialGradient id="tealGlow" cx="82%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#002627" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="terraGlow" cx="18%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#c95b3c" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#002627" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="archGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#0d9488" stroke-opacity="0.12" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Deep Emerald Canvas & Ambient Lighting -->
+  <rect width="1200" height="630" fill="url(#bgCanvas)" />
+  <rect width="1200" height="630" fill="url(#tealGlow)" />
+  <rect width="1200" height="630" fill="url(#terraGlow)" />
+  <rect width="1200" height="630" fill="url(#archGrid)" />
+
+  <!-- Top & Bottom Brand Accent Bars -->
+  <rect x="0" y="0" width="1200" height="10" fill="#0d9488" />
+  <rect x="0" y="10" width="1200" height="4" fill="#f59e0b" />
+  <rect x="0" y="620" width="1200" height="10" fill="#c95b3c" />
+
+  <!-- Executive Frame -->
+  <rect x="36" y="34" width="1128" height="562" rx="24" fill="none" stroke="#115e59" stroke-width="2" />
+
+  <!-- Right Geometric Apex Node Emblem -->
+  <g transform="translate(915, 78)">
+    <circle cx="115" cy="115" r="112" fill="#053335" fill-opacity="0.65" stroke="#0d9488" stroke-width="2" />
+    <circle cx="115" cy="115" r="80" fill="none" stroke="#c95b3c" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="8 6" />
+    <polygon points="115,34 192,174 38,174" fill="#0d9488" fill-opacity="0.88" />
+    <polygon points="115,72 164,174 66,174" fill="#002627" />
+    <polygon points="115,108 143,174 87,174" fill="#f59e0b" />
+    <circle cx="115" cy="34" r="8" fill="#f59e0b" />
+    <circle cx="38" cy="174" r="6" fill="#c95b3c" />
+    <circle cx="192" cy="174" r="6" fill="#0d9488" />
+  </g>
+
+  <!-- Corporate Badge -->
+  <g transform="translate(76, 68)">
+    <rect x="0" y="0" width="446" height="38" rx="19" fill="#053335" stroke="#0d9488" stroke-width="1.5" />
+    <circle cx="22" cy="19" r="6" fill="#f59e0b" />
+    <text x="40" y="24" fill="#99f6e4" font-family="Montserrat, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">
+      APEX ROOT LLC · SHERIDAN, WYOMING USA
+    </text>
+  </g>
+
+  <!-- Primary Display Headline -->
+  <text x="76" y="176" fill="#f8fafc" font-family="Montserrat, system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" letter-spacing="-0.8">
+    Sub-Second Edge Platforms
+  </text>
+  <text x="76" y="240" fill="#f8fafc" font-family="Montserrat, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.6">
+    <tspan fill="#2dd4bf">&amp; Autonomous AI</tspan>
+    <tspan fill="#f59e0b"> Systems</tspan>
+  </text>
+
+  <!-- Accent Rule -->
+  <rect x="76" y="264" width="160" height="6" rx="3" fill="#c95b3c" />
+  <rect x="246" y="264" width="110" height="6" rx="3" fill="#0d9488" />
+  <rect x="366" y="264" width="56" height="6" rx="3" fill="#f59e0b" />
+
+  <!-- Subtitle -->
+  <text x="76" y="308" fill="#cbd5e1" font-family="Open Sans, system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">
+    Cloudflare Workers/D1 · Evolution Horde v7.1.0 MCP · Technical SEO &amp; GEO (llms.txt)
+  </text>
+
+  <!-- 4 Proof KPI Cards -->
+  <g transform="translate(76, 350)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="248" height="148" rx="18" fill="#053335" stroke="#115e59" stroke-width="1.5" />
+    <rect x="0" y="0" width="248" height="7" rx="3.5" fill="#0d9488" />
+    <text x="22" y="58" fill="#f8fafc" font-family="Montserrat, system-ui, sans-serif" font-size="36" font-weight="800">100/100</text>
+    <text x="22" y="92" fill="#2dd4bf" font-family="Montserrat, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">&lt;0.5S EDGE CWV</text>
+    <text x="22" y="120" fill="#cbd5e1" font-family="Open Sans, system-ui, sans-serif" font-size="13">-60% to -85% Cloud OpEx</text>
+
+    <!-- Card 2 -->
+    <g transform="translate(266, 0)">
+      <rect x="0" y="0" width="248" height="148" rx="18" fill="#053335" stroke="#115e59" stroke-width="1.5" />
+      <rect x="0" y="0" width="248" height="7" rx="3.5" fill="#f59e0b" />
+      <text x="22" y="58" fill="#f8fafc" font-family="Montserrat, system-ui, sans-serif" font-size="36" font-weight="800">36 Agents</text>
+      <text x="22" y="92" fill="#fbbf24" font-family="Montserrat, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">EVOLUTION HORDE v7.1</text>
+      <text x="22" y="120" fill="#cbd5e1" font-family="Open Sans, system-ui, sans-serif" font-size="13">34 Zero-PII MCP Tools</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(532, 0)">
+      <rect x="0" y="0" width="248" height="148" rx="18" fill="#053335" stroke="#115e59" stroke-width="1.5" />
+      <rect x="0" y="0" width="248" height="7" rx="3.5" fill="#c95b3c" />
+      <text x="22" y="58" fill="#f8fafc" font-family="Montserrat, system-ui, sans-serif" font-size="36" font-weight="800">+320%</text>
+      <text x="22" y="92" fill="#fb923c" font-family="Montserrat, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">ORGANIC &amp; GEO SEARCH</text>
+      <text x="22" y="120" fill="#cbd5e1" font-family="Open Sans, system-ui, sans-serif" font-size="13">#1 Google Maps Local Pack</text>
+    </g>
+
+    <!-- Card 4 -->
+    <g transform="translate(798, 0)">
+      <rect x="0" y="0" width="250" height="148" rx="18" fill="#053335" stroke="#115e59" stroke-width="1.5" />
+      <rect x="0" y="0" width="250" height="7" rx="3.5" fill="#0d9488" />
+      <text x="22" y="58" fill="#f8fafc" font-family="Montserrat, system-ui, sans-serif" font-size="36" font-weight="800">99.999%</text>
+      <text x="22" y="92" fill="#2dd4bf" font-family="Montserrat, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">DIIA 20M+ HERITAGE</text>
+      <text x="22" y="120" fill="#cbd5e1" font-family="Open Sans, system-ui, sans-serif" font-size="13">Stripe + W-8BEN/W-9 Portal</text>
+    </g>
+  </g>
+
+  <!-- Footer Strip -->
+  <g transform="translate(76, 524)">
+    <rect x="0" y="0" width="1048" height="44" rx="12" fill="#021b1c" stroke="#115e59" stroke-width="1" />
+    <text x="22" y="28" fill="#f59e0b" font-family="Montserrat, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="0.8">
+      https://apex-root.com · Free Live 100-Point Site Audit at /audit/
+    </text>
+    <text x="1026" y="28" text-anchor="end" fill="#99f6e4" font-family="Open Sans, system-ui, sans-serif" font-size="14" font-weight="600">
+      Dmytro Symonenko · Founder &amp; Chief Architect
+    </text>
+  </g>
+</svg>

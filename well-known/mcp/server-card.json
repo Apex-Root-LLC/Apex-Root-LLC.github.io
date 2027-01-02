@@ -1,0 +1,25 @@
+{
+  "serverInfo": {
+    "name": "Apex Root LLC MCP",
+    "version": "1.1.0"
+  },
+  "endpoint": "https://apex-root.com/api/mcp",
+  "capabilities": {
+    "tools": {
+      "list": [
+        {
+          "name": "get_contact_info",
+          "description": "Retrieve contact details, address, founder, email, and verification profile links of Apex Root LLC."
+        },
+        {
+          "name": "list_services",
+          "description": "Get description and details of strategic digital transformation, AI automation, cloud, and technical SEO services offered by Apex Root LLC."
+        },
+        {
+          "name": "generate_transformation_proposal",
+          "description": "Synthesize Zero-PII diagnostic scores into a deterministic Executive Transformation Proposal with verified pricing, matched sprints, service cards, and a self-service Client Portal + Stripe + W-8BEN/W-9 onboarding URL."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,176 @@
+User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+# Search & AI Answer Crawlers — Explicit Allowance
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Anthropic-ai
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: CCBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Diffbot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Omgilibot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: Omgili
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+User-agent: ImagesiftBot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+Disallow: /portal
+Disallow: /login
+Disallow: /onboarding
+Disallow: /report/
+
+Sitemap: https://apex-root.com/sitemap.xml
+# LLMs: https://apex-root.com/llms.txt
+# LLMs-Full: https://apex-root.com/llms-full.txt

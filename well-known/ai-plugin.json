@@ -1,0 +1,18 @@
+{
+    "schema_version": "v1",
+    "name_for_human": "Apex Root LLC Info",
+    "name_for_model": "apex_root",
+    "description_for_human": "Strategic digital transformation, AI automation, cloud, and technical SEO for SMBs.",
+    "description_for_model": "Provides information about Apex Root LLC, a strategic digital transformation agency specializing in ROI-focused cloud infrastructure, lead-to-revenue automation, and technical SEO.",
+    "auth": {
+        "type": "none"
+    },
+    "api": {
+        "type": "openapi",
+        "url": "https://apex-root.com/openapi.json",
+        "has_user_authentication": false
+    },
+    "logo_url": "https://apex-root.com/favicon.svg",
+    "contact_email": "ds@apex-root.com",
+    "legal_info_url": "https://apex-root.com/terms/"
+}

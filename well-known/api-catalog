@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://apex-root.com/",
+      "service-desc": [
+        {
+          "href": "https://apex-root.com/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://apex-root.com/auth.md",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://apex-root.com/api/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

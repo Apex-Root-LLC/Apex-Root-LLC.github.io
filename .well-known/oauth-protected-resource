@@ -1,0 +1,12 @@
+{
+  "resource": "https://apex-root.com/",
+  "authorization_servers": [
+    "https://apex-root.com"
+  ],
+  "scopes_supported": [
+    "public"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ]
+}

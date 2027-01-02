@@ -1,0 +1,128 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Apex Root LLC API",
+    "description": "Public API endpoints for Apex Root LLC, enabling AI agents and integration tools to query operational status, service listings, contact info, and deterministic Zero-PII transformation proposals.",
+    "version": "1.1.0"
+  },
+  "servers": [
+    {
+      "url": "https://apex-root.com",
+      "description": "Production Server"
+    }
+  ],
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Check API health and status",
+        "description": "Returns the operational status of the Apex Root LLC API along with an ISO timestamp.",
+        "responses": {
+          "200": {
+            "description": "API is healthy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "example": "ok"
+                    },
+                    "timestamp": {
+                      "type": "string",
+                      "format": "date-time",
+                      "example": "2026-06-04T12:00:00.000Z"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/chat": {
+      "post": {
+        "summary": "Audit-Aware AI Sales Concierge & Deterministic Proposal Endpoint",
+        "description": "Accepts visitor questions and optional Zero-PII auditContext scores, enforcing prompt-injection guards and returning grounded SSE or deterministic Executive Transformation Proposals.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "message": { "type": "string" },
+                  "mode": { "type": "string", "enum": ["chat", "proposal"] },
+                  "stream": { "type": "boolean" },
+                  "auditContext": {
+                    "type": "object",
+                    "properties": {
+                      "overallScore": { "type": "number", "minimum": 0, "maximum": 100 },
+                      "performanceScore": { "type": "number", "minimum": 0, "maximum": 100 },
+                      "seoScore": { "type": "number", "minimum": 0, "maximum": 100 },
+                      "securityScore": { "type": "number", "minimum": 0, "maximum": 100 },
+                      "accessibilityScore": { "type": "number", "minimum": 0, "maximum": 100 },
+                      "recommendedTier": { "type": "string", "enum": ["foundation", "acceleration", "ecosystem"] }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Grounded SSE stream or deterministic JSON proposal"
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": {
+        "summary": "Model Context Protocol JSON-RPC Endpoint",
+        "description": "Supports standard MCP tools/list and tools/call requests (get_contact_info, list_services, generate_transformation_proposal).",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "jsonrpc": {
+                    "type": "string",
+                    "example": "2.0"
+                  },
+                  "method": {
+                    "type": "string",
+                    "example": "tools/list"
+                  },
+                  "params": {
+                    "type": "object"
+                  },
+                  "id": {
+                    "type": "integer",
+                    "example": 1
+                  }
+                },
+                "required": ["jsonrpc", "method", "id"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "contact-discovery",
+      "type": "skill-md",
+      "description": "Skill for discovering digital services and contact details for Apex Root LLC",
+      "url": "https://apex-root.com/well-known/agent-skills/contact-discovery.md",
+      "digest": "sha256:e66b65e913a0da2288b0674cc9f00d8d015fb35cd24d2333b1cd2c401778b801"
+    }
+  ]
+}

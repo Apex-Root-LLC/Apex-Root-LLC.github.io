@@ -1,0 +1,24 @@
+; =========================================================================
+; DNS for AI Discovery (DNS-AID) Zone File Blueprint
+; Domain: apex-root.com
+; Use these records to enable DNS-based agent discovery for AI agents.
+; Make sure your zone is signed with DNSSEC.
+; =========================================================================
+
+$ORIGIN apex-root.com.
+
+; 1. Agent Discovery Entrypoint Zone DNS-AID Records (RFC 9460 & draft-mozleywilliams-dnsop-dnsaid)
+; Pointing to the A2A Agent Card for general interaction
+_index._agents   IN  HTTPS  1 apex-root.com. alpn="a2a" port=443 mandatory=alpn,port
+_a2a._agents     IN  HTTPS  1 apex-root.com. alpn="a2a" port=443 mandatory=alpn,port
+
+; 2. MCP Server Discovery DNS-AID Record (SEP-1649 / MCP Agent Discovery)
+; Pointing to the MCP Server Card
+_mcp._agents     IN  HTTPS  1 apex-root.com. alpn="mcp" port=443 mandatory=alpn,port
+
+; 3. Developer Documentation and API Discovery DNS-AID Record
+; Pointing to the API Catalog
+_api._agents     IN  HTTPS  1 apex-root.com. alpn="api" port=443 mandatory=alpn,port
+
+; 4. BIMI Record for Email Logo
+default._bimi    IN  TXT    "v=BIMI1; l=https://apex-root.com/bimi-logo.svg; a=;"

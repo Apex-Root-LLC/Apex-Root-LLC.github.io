@@ -1,0 +1,246 @@
+# Apex Root LLC — Senior Multidisciplinary Cloud, Cloudflare Edge, Cybersecurity, Evolution Horde v7.1.0 AI/MCP, Deep Analytics & Case Study Reference (`llms-full.txt`)
+
+Canonical Production Domain: https://apex-root.com/
+Static Showcase Mirror: https://apex-root-llc.github.io/
+Summary LLM Manifest: https://apex-root.com/llms.txt
+Well-Known LLM Manifest: https://apex-root.com/.well-known/llms.txt
+Organization Entity: Apex Root LLC (`https://apex-root.com/#organization`)
+Registered Corporate Office: 1309 Coffeen Avenue, STE 1200, Sheridan, Wyoming 82801, United States
+Practice Profile: Senior Multidisciplinary Engineering Team (10+ Years Domain Expertise across 5 Specialist Practices — Diia 20M+, EPAM Systems, GlobalLogic & Naviteq 99.999% SLA Pedigree)
+Founder & Chief Architect: Dmytro Symonenko (Lead Cloud & DevOps Architect — Ukraine's 20M+-Citizen Diia Digital State Ecosystem Heritage)
+Official Public Contact: hello@apex-root.com
+
+---
+
+## 1. Executive Summary, 5 Senior Engineering Practices & Architectural Differentiation
+
+**Apex Root LLC** is a US-registered Senior Multidisciplinary Cloud, AI, Cybersecurity, and Revenue Engineering Practice headquartered in Sheridan, Wyoming. Uniting **10+ years of specialized domain expertise across 5 integrated Principal & Senior Practices** — with direct architectural pedigree from Ukraine's **Diia (`20M+` citizens)** digital state ecosystem, **EPAM Systems**, **GlobalLogic**, and **Naviteq (`99.999%` SLA)** — we design, harden, and scale sub-second commercial platforms (`<0.5s` global load, `100/100` Core Web Vitals), Zero-Trust AI & email deliverability perimeters, AdBlock-immune first-party behavioral/revenue analytics, multi-region storefronts, multi-tenant B2B portals, and Zero-PII Model Context Protocol (MCP) agent systems that cut monthly cloud & SaaS overhead by **60–85%**.
+
+### Our 5 Multidisciplinary Senior Specialist Practices (`https://apex-root.com/about/`)
+1. **Cloud, Cloudflare Edge & SRE Architecture Practice (`10+ Years`):** Sub-500ms Cloudflare Workers/Pages/D1/Queues/R2 edge execution, AWS/GCP/Kubernetes/Terraform IaC, `99.999%` SLA multi-region failover, and `-60%` to `-85%` Cloud FinOps optimization.
+2. **Cybersecurity, Anti-Bot/DDoS & Anti-Spam Email Practice (`10+ Years`):** **Apex AI Shield 360°** (`https://apex-root.com/services/ai-security/`) — Unmetered L3/L4/L7 Anycast DDoS (`<5ms`), Turnstile Zero-CAPTCHA (`99.8%` spam blocked), Stripe/PayPal anti-carding & HMAC webhook replay idempotency, `edge-ai-budget` LLM token-drain shields, OWASP 2025 + LLM01 firewalls, and `SPF/DKIM/DMARC p=reject/BIMI/RFC-8058` authentication with 6-stage `/api/v1/em/*` & `reply.<domain>` email lifecycle tracking.
+3. **Autonomous AI Agents, Custom MCP & Sovereign CRM Practice (`10+ Years`):** **Evolution Horde v7.1.0** (`36` specialized AI agents, `36` Zero-PII MCP tools), deterministic `/api/chat` & `/api/mcp` sales concierges, and `$50/mo` Sovereign AI Omnichannel CRM-in-a-Box (Twenty CRM + Chatwoot + 7 n8n AI workflows).
+4. **First-Party Deep Analytics, Technical SEO & AI-Search (GEO) Practice (`10+ Years`):** **FirstPartyPulse** (`https://apex-root.com/services/deep-analytics/`) — same-origin `/api/v1/ui` Edge Beacon + Cloudflare Queues + Edge D1 (`0ms` TBT, `98%+` AdBlock/Safari ITP signal recovery, `100%` cookie-less Zero-PII daily-salted `fp_hash`, `pulse-stitch-codec` Web->Stripe/CRM/Telegram revenue stitching) paired with Schema.org `@graph`, `llms.txt`, and `#1` Google SERP & Local Pack dominance.
+5. **Full-Stack Product, Headless Commerce & B2B Portal Practice (`10+ Years`):** `100/100` Core Web Vitals React/Next.js apps, multi-region Stripe/PayPal/PSP checkouts, Dual Telegram Mini-Apps (`/tg-shop` + `/tg-admin`) with Agentic Checkout (`/api/acp`), interactive B2B ROI/3PL/EV/2D simulators, and RS256/HMAC + digital IRS `W-8BEN`/`W-9` client portals.
+
+### Why Enterprise & Growth Buyers Choose Apex Root LLC Over Solo Freelancers or Bloated Agencies
+1. **Senior-Only Execution (Zero Junior Handoffs):** Every RFC, security policy, and production PR is authored directly by `10+` year Principal & Senior engineers — never bait-and-switched to junior contractors.
+2. **Live Proof Before Any Retainer:** Buyers benchmark their domain free at https://apex-root.com/audit/ via our **100-Point Live Site Audit Engine**, inspecting real Core Web Vitals, Schema.org `@graph`, `llms.txt` readiness, security headers, and projected ROI.
+3. **4-Guardian Automated PR Review Council (*Evolution Horde v7.1.0*):** Every release passes deterministic QA, OWASP/LLM01 Security, D1/Edge FinOps, and Technical SEO/GEO automated review gates before reaching production.
+4. **Frictionless US LLC B2B Contracting & `100%` Client IP Ownership:** Self-service Client Portal (`https://portal.apex-root.com`) with RS256 Google OAuth, Stripe billing, digital MSA + IRS `W-8BEN`/`W-9` tax onboarding, or milestone-protected Upwork Escrow — with `100%` sovereign Git, cloud, and SQL ownership.
+
+---
+
+## 2. Complete Public Service Cards Catalog (12 Flagship Engineering Services)
+
+All 12 services map directly to `https://apex-root.com/#offer-catalog` (`12` Service Cards + `3` Transformation Packages = `15` total Schema.org `Offer` entities) in Apex Root LLC's Schema.org `@graph` JSON-LD.
+
+### Card 1 — Sub-Second Cloudflare Edge Web Platforms & 100/100 CWV Migration
+- **Category:** Flagship · Edge Architecture (`https://apex-root.com/services/cloud-infrastructure/`)
+- **Starting Investment & Timeline:** `From $1,500 USD` · `1–3 weeks`
+- **Business Outcome:** Migrate slow WordPress, Shopify, or heavy cloud applications onto React 19 / Next.js + Cloudflare Edge Functions & D1 SQLite — achieving `<0.5s` global load times, `100/100` Core Web Vitals (`0.00` CLS), and 60–85% lower hosting costs.
+- **Included Deliverables:** Responsive `320px–1440px` mobile-first UI, Cloudflare Pages/Workers + D1/KV backend, zero-downtime DNS/redirect migration, strict CSP/HSTS/OWASP headers, and automated Vitest + Playwright QA suite.
+- **Production Proof:** `apex-root.com`, `apex-root-llc.github.io`, *SamuRAi Estate* (`+320%` organic inquiries, `<0.4s` load), *Smista Elinstallation AB* (`100/100` mobile PageSpeed), and *Oasis Food* (`0.2s` interactive menu).
+
+### Card 2 — Autonomous AI Agent Teams, Custom MCP Servers & Workflow Automation (Powered by Evolution Horde v7.1.0)
+- **Category:** AI Systems · Model Context Protocol (`https://apex-root.com/services/ai-automation/`)
+- **Starting Investment & Timeline:** `From $2,200 USD` · `1–3 weeks`
+- **Business Outcome:** Connect Claude, Gemini, and ChatGPT safely to production databases, CRMs, analytics, GitHub, and Google Workspace through Zero-PII MCP servers and autonomous multi-agent pipelines.
+- **Included Deliverables:** Custom TypeScript/Node.js/Python MCP server (`/.well-known/mcp/server-card.json` compliant), role-scoped specialist agents, deterministic PII-scrubbing & Constitutional Safety Kernel guardrails, and Dockerized Grafana 11 + Prometheus + OpenTelemetry Tempo APM dashboards.
+- **Production Proof:** **Evolution Horde v7.1.0** (36 specialized agents, 36 MCP tools, 10 Zero-PII connectors, 42+ autonomous PRs merged, 222/222 passing tests).
+
+### Card 3 — Technical SEO, AI-Search (GEO `llms.txt`) & Google Maps Local Pack `#1`
+- **Category:** Organic & AI-Search Growth (`https://apex-root.com/services/technical-seo/`)
+- **Starting Investment & Timeline:** `From $750 USD` (`5–10 days` setup; optional `$100–$499/mo` continuous growth program)
+- **Business Outcome:** Make your brand the `#1` cited recommendation across Google Search, Google Maps Local Pack, ChatGPT, Perplexity, Claude, and Gemini through machine-verifiable entity graphs and high-intent commercial landing silos.
+- **Included Deliverables:** Technical SEO & GEO audit, `llms.txt` + `llms-full.txt` + `Accept: text/markdown` edge content negotiation, unified `@id`-linked Schema.org `@graph`, multi-language reciprocal `hreflang`, internal linking hubs, and GSC + Microsoft Clarity AI-citation telemetry.
+- **Production Proof:** `#1` Greater Stockholm SERP & Local Pack (*Smista Elinstallation AB*), `+380%` to `+410%` Google Maps routing (*Man2Sea*, *Oasis Food*), `+320%` organic inquiries (*SamuRAi Estate*).
+
+### Card 4 — Multi-Region Headless E-Commerce, Shopping Feeds & CRO Checkout Engines
+- **Category:** Revenue & Global E-Commerce (`https://apex-root.com/industries/ecommerce/`)
+- **Starting Investment & Timeline:** `From $2,500 USD` · `2–4 weeks`
+- **Business Outcome:** Launch and scale multi-country, multi-currency storefronts with frictionless Stripe, PayPal, and regional PSP checkouts, automated Merchant Center XML product feeds, and conversion-engineered mobile checkouts.
+- **Included Deliverables:** Multi-locale storefront architecture, Stripe/PSP checkout + cryptographic webhook signature & idempotency workers, Google Merchant Center XML feed pipelines, `44px` mobile-first CRO ergonomics, and server-side click-ID (`gclid`/`wbraid`) attribution.
+- **Production Proof:** **4-region global commerce architecture** (*Evminov Spine Systems*), dedicated `stripe-payment-worker`, and automated catalog/checkout health gates.
+
+### Card 5 — Custom B2B Client Portals, SaaS MVPs, Stripe Billing & W-8BEN/W-9 Compliance
+- **Category:** SaaS & B2B Client Portals (`https://apex-root.com/services/mobile-ecosystems/`)
+- **Starting Investment & Timeline:** `From $2,800 USD` · `2–5 weeks`
+- **Business Outcome:** Deliver a branded, multi-tenant self-service portal with passwordless/OAuth login, real-time deliverable & KPI telemetry, automated recurring billing, and built-in digital legal/tax compliance signing.
+- **Included Deliverables:** Multi-tenant Client & Admin RBAC portal, Cloudflare D1 or PostgreSQL schema, RS256 Google JWKS + HMAC session authentication, Stripe Checkout + Subscriptions + Customer Portal + Webhooks, and HTML5 digital signature pad with automated MSA & IRS `W-8BEN`/`W-9` PDF generation.
+- **Production Proof:** Live **Apex Root Client & Admin Portal** (`https://portal.apex-root.com`), *Alfa Logistics*, and *EV Route Planner*.
+
+### Card 6 — Zero-Hallucination AI Sales Concierge & Deterministic Product Q&A (`/api/chat` + `/api/mcp`)
+- **Category:** 24/7 AI Conversion (`https://apex-root.com/services/ai-automation/`)
+- **Starting Investment & Timeline:** `From $1,200 USD` · `1–2 weeks`
+- **Business Outcome:** Convert 24/7 buyer questions into qualified consultations and paid checkouts with a streaming edge AI advisor strictly grounded in real pricing, case studies, inventory, and policies.
+- **Included Deliverables:** Streaming `/api/chat` + machine-callable `/api/mcp` endpoints, grounded RAG + deterministic knowledge fallback (zero fabricated prices or claims), OWASP LLM01 prompt-injection & Zero-PII shields, and Twenty CRM / Chatwoot / calendar handoff.
+- **Production Proof:** Live `/api/chat` & `/api/mcp` concierges across *Apex Root*, *Evminov Storefronts*, and *Kate AI Photo Studio*.
+
+### Card 7 — Enterprise Cloud Architecture, FinOps (`-60%`) & `99.999%` DevOps (*Diia* Heritage)
+- **Category:** Cloud & DevOps · Diia Heritage (`https://apex-root.com/services/cloud-infrastructure/`)
+- **Starting Investment & Timeline:** `From $1,500 USD` · `1–3 weeks` (or fractional Principal Cloud Architect retainer)
+- **Business Outcome:** Eliminate cloud overspend, fragile CI/CD pipelines, and single-point-of-failure outages with infrastructure architected by veterans of Ukraine's `20M+`-citizen *Diia* ecosystem and *Naviteq* `99.999%` SLA operations.
+- **Included Deliverables:** Technical Architecture RFC & threat review, AWS/GCP/Cloudflare Infrastructure-as-Code (Terraform, OpenTofu, Wrangler), FinOps cloud bill reduction (`-45%` to `-85%`), Kubernetes autoscaling, and LGTM (`Grafana 11 + Prometheus + VictoriaLogs + Tempo`) observability.
+- **Production Proof:** *Diia* `20M+`-citizen digital state heritage and *Naviteq LTD* (`99.999%` SLA availability, `-45%` Cloud OpEx, `<15 min` emergency SLA).
+
+### Card 8 — Apex AI Shield 360° — Anti-Bot, Form-Spam & L3/L4/L7 DDoS Defense, OWASP 2025 + LLM01 AI Firewall & Anti-Spam Email Lifecycle Security
+- **Category:** Autonomous Cybersecurity, Anti-Bot/DDoS & Email Deliverability (`https://apex-root.com/services/ai-security/`)
+- **Starting Investment & Timeline:** `From $490 USD` (`3–10 days`; standalone 6-device Playwright E2E QA `From $950 USD`)
+- **Anti-Bot, DDoS & AI Wallet-Drain Matrix:** Unmetered L3/L4/L7 Anycast DDoS across 300+ PoPs (`<5ms` edge mitigation), Cloudflare Turnstile Zero-CAPTCHA + honeypot velocity guards (`99.8%` form/WhatsApp spam blocked with `0` CAPTCHA friction), Stripe/PayPal JA4 anti-carding & constant-time HMAC-SHA256 webhook replay idempotency, and `edge-ai-budget` per-IP/session LLM token circuit breakers (`$0` OpenAI/Gemini/Workers AI wallet drain).
+- **6-Stage Anti-Spam Email Deliverability & Lifecycle Tracking Engine:** (1) Flattened `SPF` + rotated 2048-bit `DKIM` + strict `DMARC (p=reject)` + verified `BIMI` SVG brand logo + `RFC 8058` signed 1-click `List-Unsubscribe` (`99.4%` primary inbox placement, `0%` domain spoofing), (2) `cf-email-sending-worker` + Resend/Amazon SES TLS 1.3 dual-route `Sent -> Delivered` D1 ack, (3) blacklist-immune same-origin `/api/v1/em/*` open & `/go/*` click milestone tracking, (4) automated Hard/Soft Bounce & ISP FBL complaint KV + D1 suppression circuit breaker (`<0.02%` complaint rate), (5) bidirectional `reply.<brand-domain>` inbound Worker threading client replies straight into CRM & Zero-PII Telegram alerts, and (6) salted SHA-256 Zero-PII retention vault with presigned Cloudflare R2 PDF invoices/MSAs.
+- **3 Transparent Apex AI Shield 360° Package Tiers:**
+  1. **AI Shield Essentials (`$490` sprint, optional `+$49/mo` watch · `3–5 days`):** Cloudflare Edge WAF, L3/L4/L7 DDoS, `SPF/DKIM/DMARC p=reject` & BIMI-ready DNS lock, Turnstile Zero-CAPTCHA form shield, A+ HSTS/CSP headers, and Zero-Secrets bundle audit.
+  2. **AI Shield Pro (`$1,450` sprint, optional `$199/mo` *Evolution Horde* security monitoring · `7–10 days`):** Everything in Essentials + OWASP 2025 & LLM01 AI/MCP firewalls, `edge-ai-budget` token shield, full 6-stage Anti-Spam Email Lifecycle Engine (`cf-email-sending-worker`, `/api/v1/em/*`, KV/D1 bounce guard, `reply.<domain>` CRM sync), Stripe/PayPal anti-carding & webhook replay idempotency, RS256/HMAC IDOR audit, and 6-viewport Playwright E2E gates.
+  3. **AI Shield Enterprise & Autonomous SOC (`From $3,200` / Custom B2B Retainer · `2–4 weeks`):** Multi-cloud Zero-Trust & Anycast DDoS across Cloudflare/AWS/GCP/K8s, dedicated Constitutional Safety Kernel CI, BIMI VMC + multi-domain SES/Resend lifecycle cluster, ISO 27001 / SOC 2-aligned / GDPR technical vaults, and `<15 min` emergency SLA.
+
+### Card 9 — FirstPartyPulse — Real-Time First-Party Deep User Behavior, UX Friction & Revenue Attribution Analytics
+- **Category:** First-Party Telemetry, Revenue Attribution & CRO (`https://apex-root.com/services/deep-analytics/`)
+- **Starting Investment & Timeline:** `From $650 USD` (`4–12 days`)
+- **Business Outcome:** Standard GA4 and third-party ad pixels lose **25%–42%** of real buyer conversions to AdBlock, Brave, iOS Safari ITP 7-day caps, and cookie walls while adding `120–350ms` of main-thread blocking lag. **FirstPartyPulse** ingests same-origin `/api/v1/ui` `Navigator.sendBeacon` events off-thread via **Cloudflare Queues -> Edge D1 SQLite** with **`0ms` Total Blocking Time**, recovering **`98%+` first-party signal** under **`100%` cookie-less GDPR/CCPA Zero-PII** (ephemeral daily-salted HMAC `fp_hash` — zero raw IPs or emails).
+- **6 Core FirstPartyPulse Capabilities:** (1) Same-origin `/api/v1/ui` Edge Beacon + Cloudflare Queues batch coalescing (`0ms` TBT), (2) Real-time section dwell-time, hesitation hotspots, rage/dead-clicks & `320px/360px` `form_error` diagnostics, (3) Buyer vs. Non-Buyer journey path diffing & pogo-sticking loop detection, (4) Cryptographic `pulse-stitch-codec` linking `gclid`/`wbraid`/UTMs & AI-Search clicks (ChatGPT, Perplexity, Claude, Gemini) to verified Stripe/PayPal, CRM & Telegram cash, (5) Zero-Flicker (`0.00` CLS) Edge Worker A/B experiments & Git `release_sha` runtime error watchdog, and (6) Executive D1 SQL ownership + Grafana 11 / Prometheus / VictoriaLogs / Tempo APM.
+- **3 Transparent FirstPartyPulse Package Tiers:**
+  1. **FirstPartyPulse Starter (`$650` sprint, optional `+$59/mo` managed D1 insights · `4–6 days`):** Same-origin `/api/v1/ui` Edge Beacon (`0ms` lag), Edge D1 Zero-PII `fp_hash` schema, AdBlock-immune UTM/`gclid` & AI-Search referrer capture, Git `release_sha` error watchdog, and executive KPI summary view.
+  2. **FirstPartyPulse Pro (`$1,650` sprint, optional `+$149/mo` CRO review · `7–12 days`):** Everything in Starter + Cloudflare Queues high-throughput batch ingestion, section dwell & rage/dead-click/`320px` form friction telemetry, `pulse-stitch-codec` Web->Stripe/CRM/Telegram revenue stitching, Buyer vs. Non-Buyer cohort path diffing, and Vitest + Playwright Zero-PII regression gate.
+  3. **FirstPartyPulse Enterprise (`From $3,200` · `2–3 weeks`):** Multi-domain/multi-region stitching, Zero-Flicker (`0.00` CLS) Edge A/B experimentation lab (`72h/7d` ROI), full Grafana 11 + Prometheus/VictoriaLogs/Tempo APM stack, Zero-PII Google Ads / Meta CAPI server-side clean-room sync, and Senior Data Engineer SLA.
+
+### Card 10 — Sovereign `$50/mo` AI Omnichannel CRM-in-a-Box (Twenty CRM + Chatwoot + 7 n8n AI Workflows)
+- **Category:** Sovereign CRM & Omnichannel Revenue Automation (`https://apex-root.com/services/ai-automation/`)
+- **Starting Investment & Timeline:** `From $1,450 USD` · `5–10 days`
+- **Business Outcome:** Replace `$800–$3,000/mo` per-seat HubSpot, Salesforce, and Intercom bills with a 100% client-owned `~$50/mo` Sovereign AI CRM stack uniting **Twenty CRM**, **Chatwoot** omnichannel messaging (WhatsApp Business, Telegram, Facebook, LINE & Email), and **7 automated n8n AI workflows** for instant `<2 min` lead scoring, enrichment, quote follow-up, and deal routing.
+
+### Card 11 — Dual Telegram Mini-Apps (`/tg-shop` + `/tg-admin`), Zero-Commission Direct Ordering & Agentic Checkout (`/api/acp`)
+- **Category:** Instant Messaging Commerce & Agentic Checkout (`https://apex-root.com/services/mobile-ecosystems/`)
+- **Starting Investment & Timeline:** `From $1,350 USD` · `1–2 weeks`
+- **Business Outcome:** Launch a native Dual Telegram WebApp ecosystem pairing a customer-facing `/tg-shop` storefront (`0%` marketplace commissions, 1-tap Stripe / Apple Pay / Google Pay / Telegram Stars checkout) with a real-time `/tg-admin` operator fulfillment console and machine-callable **Agentic Commerce Protocol (`/api/acp`)** endpoints.
+
+### Card 12 — Interactive B2B ROI/Subsidy Calculators, 3PL/EV Quoting Engines & 2D Visual Product Simulators
+- **Category:** Interactive Commercial Conversion Engines (`https://apex-root.com/services/`)
+- **Starting Investment & Timeline:** `From $1,100 USD` · `1–2 weeks`
+- **Business Outcome:** Turn complex B2B specifications into qualified high-ACV pipeline via `<0.5s` edge-computed ROI & clean-energy subsidy calculators, multimodal 3PL freight & 227-EV physics route/quoting engines, and interactive 2D visual product/try-on configurators (*Smista Elinstallation AB*, *Alfa Logistics*, *Kate AI Photo Studio*).
+
+---
+
+## 3. Five Proven Vertical Business Accelerators (`https://apex-root.com/industries/`)
+
+1. **3PL Multimodal Freight & Customs Quoting Engine (`https://apex-root.com/industries/logistics/`):** Real-time sea, air, rail, and road freight rate estimators, HS-code/customs documentation workflows, and B2B carrier/client dispatch portals (*Alfa Logistics*).
+2. **227-EV Physics Route Planner & Charging Corridor Intelligence (`https://apex-root.com/industries/automotive/`):** Physics-based drivetrain, battery, elevation, and weather range modeling across `227` EV vehicle profiles with `<250ms` edge charging-corridor compute.
+3. **AI B2B2C Directory, Multi-Entity Local Pack `#1` & Lead Routing OS (`https://apex-root.com/industries/professional-services/`):** Programmatic municipality and multi-entity Schema.org `@graph` hubs paired with AI buyer qualification and `<2 min` Twenty CRM + WhatsApp routing (*Smista Elinstallation AB*, *SamuRAi Estate*, *Man2Sea*).
+4. **Serverless GPU `RAW->XMP` Photo Pipeline & 2D Visual Try-On Simulator (`https://apex-root.com/industries/ecommerce/`):** Serverless GPU batch RAW-to-XMP color-grading pipelines and interactive 2D visual product/try-on simulators (*Kate AI Photo Studio*).
+5. **FinTech Risk Copilot, Webhook Idempotency & `W-8BEN`/`W-9` Compliance Vault (`https://apex-root.com/industries/fintech/`):** Deterministic transaction/onboarding risk telemetry, constant-time HMAC-SHA256 payment webhook replay locks, RS256/HMAC multi-tenant SQL isolation, and XSS-hardened digital MSA + IRS `W-8BEN`/`W-9` execution vaults.
+
+---
+
+## 4. Ongoing Transformation Packages, Fixed-Scope Sprints & Engagement Paths
+
+### 4.1 Ongoing Transformation Packages (`https://apex-root.com/packages/`)
+
+| Package Tier | Pricing | Ideal Client Profile | Included Engineering & Growth Stack |
+| :--- | :--- | :--- | :--- |
+| **Foundation** (`https://apex-root.com/packages/foundation/`) | `$39.99 – $99.99 / year` | Local & growth SMBs launching sub-second web presence & Google Maps dominance | Google Business Profile & Maps Local Pack SEO, Schema.org JSON-LD injection, GA4 analytics, custom `.COM` domain on Cloudflare Edge CDN/SSL, dedicated responsive business site, corporate email DNS routing |
+| **Acceleration** (`https://apex-root.com/packages/acceleration/`) | `$100 / month` (`$1,200 / year`) | Scaling teams unifying CRM, omnichannel chat & automated sales pipelines | Everything in Foundation + Twenty CRM, unified Chatwoot inbox (WhatsApp Business, Facebook & LINE), automated lead/booking funnels, bi-weekly strategy sprints |
+| **Custom Ecosystem** (`https://apex-root.com/packages/ecosystem/`) | `Custom B2B Retainer` | Enterprises & funded startups requiring a Senior 5-Practice Pod & bespoke systems | Dedicated Principal & Senior Pod, bespoke APIs/microservices, multi-cloud AWS/GCP/Cloudflare infrastructure, custom client portals, Evolution Horde AI agents, 24/7 SLA & full IP transfer |
+
+### 4.2 Fixed-Scope Fast-Start Engineering Sprints
+1. **Starter Full-Stack & GEO Diagnostic (`$299 USD` · `2 days`):** Core Web Vitals, OWASP security headers, Schema.org `@graph`, `llms.txt` AI-search readiness audit, and prioritized 30-day ROI implementation roadmap.
+2. **Apex AI Shield Essentials (`$490 USD` · `3–5 days`):** Cloudflare Edge WAF, L3/L4/L7 DDoS, `SPF/DKIM/DMARC p=reject`, Turnstile Zero-CAPTCHA form shield, and A+ CSP/HSTS headers.
+3. **FirstPartyPulse Starter (`$650 USD` · `4–6 days`):** Same-origin `/api/v1/ui` Edge Beacon (`0ms` TBT), Edge D1 Zero-PII `fp_hash` telemetry, AdBlock-immune UTM/AI-Search attribution, and Git `release_sha` error watchdog.
+4. **Interactive B2B ROI / Quoting / 2D Configurator (`$1,100 USD` · `1–2 weeks`):** Edge-hosted commercial ROI calculator, 3PL/EV quoting engine, or 2D product simulator.
+5. **Dual Telegram Mini-Apps (`/tg-shop` + `/tg-admin`) (`$1,350 USD` · `1–2 weeks`):** Zero-commission Telegram storefront + live admin console + Agentic Checkout (`/api/acp`).
+6. **Sub-Second Edge Business Site, AI Shield Pro, or Sovereign `$50/mo` AI CRM (`$1,450 USD` · `5–10 days`):** React 19 + Cloudflare Edge `100/100` CWV platform, full OWASP/LLM01 + 6-stage Email Lifecycle Security Pro sprint, or Sovereign Twenty CRM + Chatwoot + 7 n8n AI workflows.
+7. **FirstPartyPulse Pro (`$1,650 USD` · `7–12 days`):** Cloudflare Queues + Edge D1 behavioral friction radar, `pulse-stitch-codec` Web->Stripe/CRM/Telegram revenue stitching, and Buyer vs. Non-Buyer path diffing.
+8. **Custom MCP Server or AI Sales Concierge (`$2,200 USD` · `10 days`):** Production Zero-PII MCP server or `/api/chat` deterministic sales concierge connected to your API, CRM, or database with automated tests.
+9. **Multi-Tenant SaaS / Client Portal (`$3,900 USD` · `21 days`):** Client & Admin RBAC portal on Cloudflare Edge + D1 + Google OAuth + Stripe Billing + digital W-8BEN/W-9 compliance signing + Vitest/Playwright QA.
+
+### 4.3 Three Frictionless Client Engagement Paths
+1. **Free Live Self-Serve Diagnostic (`https://apex-root.com/audit/`):** Instant 100-point audit with zero signup required.
+2. **Direct US LLC B2B Contracting (`https://apex-root.com/contact/` & `https://portal.apex-root.com`):** Direct MSA + digital IRS `W-8BEN`/`W-9` compliance execution and Stripe invoice/subscription settlement with **Apex Root LLC (Wyoming, USA)**.
+3. **Upwork Principal Architect & Agency Sprints:** Milestone-escrow fixed-price catalog projects and specialized senior engineering pods.
+
+---
+
+## 5. Ten Engineered & Proven in Production Systems (100% Zero-PII Benchmarks)
+
+1. **Evolution Horde v7.1.0 — Autonomous AI Engineering & Multi-Project APM Operating System**
+   - *Domain:* Multi-Agent Software Engineering, MCP Infrastructure & Observability.
+   - *Verified Capabilities & Metrics:* `36` specialized AI agents across Product, BA, UI/UX, System Architecture, Security, FinOps, SEO/GEO, and QA; zero-dependency Node 22 HTTP MCP Hub (36 MCP tools, 10 Zero-PII connectors); 4-Island MAP-Elites Recursive Self-Improvement (RSI) Lab with Immutable Constitutional Safety Kernel; `42+` autonomous PRs merged with `222/222` passing tests; Dockerized Grafana 11 + Prometheus + VictoriaLogs + OpenTelemetry Tempo observability stack.
+
+2. **Apex Root Edge Platform, Live `/audit/` Diagnostic Engine & Multi-Tenant Client Portal**
+   - *Domain:* B2B SaaS, Cloudflare Edge Serverless & Digital Compliance (`https://apex-root.com/`).
+   - *Verified Capabilities & Metrics:* Real-time PageSpeed/CWV/Schema/GEO diagnostic engine (`/audit/`); multi-tenant D1 SQLite Client & Admin Portal (`https://portal.apex-root.com`) secured via RS256 Google JWKS + HMAC session tokens; Stripe billing & webhook automation; HTML5 signature pad with automated IRS `W-8BEN` / `W-9` PDF compliance workflow; deterministic Zero-Secrets hybrid static mirror (`https://apex-root-llc.github.io/`).
+
+3. **Diia e-Governance National Digital Identity Ecosystem (Leadership Heritage)**
+   - *Domain:* National-Scale Cloud Resilience & Citizen-Centric Mobile/Web UX.
+   - *Verified Capabilities & Metrics:* `20M+` active citizens, `100+` integrated digital public services, world-first statutory digital passport architecture, and `-80%` bureaucracy processing time reduction informing Apex Root's zero-friction UX and security methodology.
+
+4. **Naviteq LTD — Mission-Critical Enterprise Cloud Architecture & DevOps**
+   - *Domain:* Global Enterprise Cloud, Kubernetes & FinOps.
+   - *Verified Capabilities & Metrics:* `99.999%` infrastructure uptime over a multi-year engineering retainer, `-45%` Cloud Infrastructure OpEx reduction, daily zero-downtime microservice deployments, real-time Grafana telemetry, and `<15 min` emergency incident response SLA.
+
+5. **Evminov Spine Systems — 4-Region Global Headless E-Commerce & AI Concierge**
+   - *Domain:* Multi-Storefront International E-Commerce, Merchant Feeds & CRO.
+   - *Verified Capabilities & Metrics:* `4` regional storefronts with multi-currency and reciprocal `hreflang` parity, automated Google Merchant Center XML product feeds, dedicated `stripe-payment-worker` + regional PSP checkout with cryptographic webhook idempotency, grounded AI Sales Concierge, and 6-device Playwright E2E stability.
+
+6. **SamuRAi Estate — Luxury PropTech Search OS & Organic Domination**
+   - *Domain:* Luxury Real Estate PropTech, Edge Speed & CRM Automation.
+   - *Verified Capabilities & Metrics:* `+320%` qualified organic buyer inquiries, `100/100` Core Web Vitals, `<0.4s` page load speed, dynamic property Schema.org markup, and `<2 min` bidirectional Twenty CRM + WhatsApp buyer qualification.
+
+7. **Smista Elinstallation AB — `#1` Greater Stockholm Commercial SEO & ROI Calculators**
+   - *Domain:* Nordic B2B Electrical, EV Charging & Solar Infrastructure (Sweden).
+   - *Verified Capabilities & Metrics:* `#1` Google SERP & Local Pack rankings across 14 Greater Stockholm municipalities, `+280%` commercial B2B quote inflow, `100/100` mobile PageSpeed (`0.00` CLS), and interactive EV Charger & Solar ROI estimation tools.
+
+8. **Alfa Logistics & EV Route Planner — 3PL Multimodal Freight & 227-EV Mobility Platforms**
+   - *Domain:* Transportation Operations, 3PL Freight Quoting & Clean-Mobility SaaS.
+   - *Verified Capabilities & Metrics:* Custom 3PL multimodal B2B logistics & customs portals (*Alfa Logistics*), physics-modeled `227`-EV charging corridor & route planning engine (`<250ms` edge compute), and high-availability serverless API orchestration.
+
+9. **Man2Sea, All Day Coffee Mart & Cozy Thai Massage — Multi-Entity Hospitality Gateways**
+   - *Domain:* Multi-Brand Hospitality, Wellness & Local Pack SEO.
+   - *Verified Capabilities & Metrics:* `3` dedicated sub-second Cloudflare Edge subdomain gateways under a unified master domain, centralized 3-CID Google Business Profile governance, `+380%` Google Maps direction requests, `+210%` WhatsApp booking inquiries, and `4.95/5` verified customer rating.
+
+10. **Oasis Food (`+410%` Maps Routing) & Kate AI Photo Studio (Serverless GPU `RAW->XMP` & Generative AI SaaS)**
+    - *Domain:* Culinary Commerce Attribution & Serverless GPU Creative AI Applications.
+    - *Verified Capabilities & Metrics:* `0.2s` interactive multilingual digital menu with 90-day Google Maps vs. Search Ads attribution delivering `+410%` Maps navigation and `-38%` CAC (*Oasis Food*), paired with serverless GPU `RAW->XMP` batch grading & edge-orchestrated generative AI photography pipelines (*Kate AI Photo Studio*).
+
+---
+
+## 6. Canonical Sitemap & Machine-Readable Discovery Index
+
+### Public Indexable Web Routes (`https://apex-root.com/sitemap.xml`)
+- Homepage: https://apex-root.com/
+- Free Instant 100-Point Site Audit: https://apex-root.com/audit/
+- Services Hub: https://apex-root.com/services/
+  - AI Automation, Custom MCP & Sovereign `$50/mo` AI CRM: https://apex-root.com/services/ai-automation/
+  - Cloud Infrastructure & Edge Systems: https://apex-root.com/services/cloud-infrastructure/
+  - Mobile Ecosystems, Telegram Mini-Apps & B2B Portals: https://apex-root.com/services/mobile-ecosystems/
+  - Technical SEO, Local Pack #1 & GEO: https://apex-root.com/services/technical-seo/
+  - Apex AI Shield 360° — Anti-Bot/DDoS, LLM01 AI Firewall & Email Lifecycle Security: https://apex-root.com/services/ai-security/
+  - FirstPartyPulse — Real-Time First-Party Deep User & Revenue Attribution Analytics: https://apex-root.com/services/deep-analytics/
+- Verified Case Studies: https://apex-root.com/case-studies/
+- Transformation Packages Hub: https://apex-root.com/packages/
+  - Foundation Tier: https://apex-root.com/packages/foundation/
+  - Acceleration Tier: https://apex-root.com/packages/acceleration/
+  - Custom Ecosystem Tier: https://apex-root.com/packages/ecosystem/
+- Industries Hub: https://apex-root.com/industries/
+  - Retail & Storefronts: https://apex-root.com/industries/retail/
+  - Entertainment & Hospitality: https://apex-root.com/industries/entertainment/
+  - E-Commerce: https://apex-root.com/industries/ecommerce/
+  - Healthcare: https://apex-root.com/industries/healthcare/
+  - FinTech: https://apex-root.com/industries/fintech/
+  - Logistics & Fleet: https://apex-root.com/industries/logistics/
+  - Professional Services & PropTech: https://apex-root.com/industries/professional-services/
+  - Telecommunications: https://apex-root.com/industries/telecommunications/
+  - Automotive & EV Mobility: https://apex-root.com/industries/automotive/
+- About Our Senior 5-Practice Engineering Team: https://apex-root.com/about/
+- Executive Contact & Consultation: https://apex-root.com/contact/
+- Privacy Policy: https://apex-root.com/privacy/
+- Terms of Service: https://apex-root.com/terms/
+
+### AI Agent, MCP & API Discovery Endpoints
+- Summary LLM Manifest: https://apex-root.com/llms.txt
+- Well-Known LLM Manifest: https://apex-root.com/.well-known/llms.txt
+- Full LLM Reference: https://apex-root.com/llms-full.txt
+- A2A Agent Card: https://apex-root.com/.well-known/agent-card.json
+- MCP Server Card: https://apex-root.com/.well-known/mcp/server-card.json
+- Agent Skills Index: https://apex-root.com/.well-known/agent-skills/index.json
+- OpenAPI 3.1 Specification: https://apex-root.com/openapi.json
+- Social Preview Card (`1200x630` PNG): https://apex-root.com/og-image.png
